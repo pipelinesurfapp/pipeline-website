@@ -120,6 +120,16 @@
   <a class="btn" href="https://apps.apple.com/us/app/pipeline-surf-forecast/id6765461314">Download Pipeline</a>
 </section>
 
+<section class="signup">
+  <h3>Get the occasional email.</h3>
+  <p>When something worth knowing ships, and when we get a call badly wrong. Not much else.</p>
+  <form data-signup data-source="website_home" novalidate>
+    <label for="signup-email-home" class="visually-hidden">Email address</label>
+    <input id="signup-email-home" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+    <button type="submit">Sign up</button>
+    <div class="signup-status" data-signup-status role="status" aria-live="polite"></div>
+  </form>
+</section>
 <footer class="footer">
   <div class="cols">
     <div>
@@ -139,5 +149,6 @@
   </div>
 </footer>
 </div>
+<script src="/signup.js" defer></script>
 </body>
 </html>
